@@ -1,6 +1,10 @@
-This app serves to be a cross-platform port of Denki's Sky Games recompilations to many devices
+# Planning
 
-# Platforms
+This document serves as a section of notes we should use to plan the project.
+
+---
+
+## Platforms
 Below is a list of platforms we should plan to support.
 
 * Web
@@ -14,5 +18,5 @@ Below is a list of platforms we should plan to support.
 * LG webOS (?)
 * Steam (?)
 
-# Inputs
+## Inputs
 The app should support a variety of inputs, from keyboard and mouse, to gamepad and even TV remote (?)
