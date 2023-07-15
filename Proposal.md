@@ -17,10 +17,10 @@ the main target audience would be people in the STG Gaming discord (as they will
 
 
 # Team
- Colbalt
- DirectGaming
- Fner
- Tumble
+- Colbalt
+- DirectGaming
+- Fner
+- Tumble
 
  > we will develop in a live share and then eventialy dispirce into our own sections of code
 
