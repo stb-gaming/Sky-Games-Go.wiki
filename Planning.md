@@ -1,6 +1,8 @@
-cross platform thing
+This app serves to be a cross-platform port of Denki's Sky Games recompilations to many devices
 
 # Platforms
+Below is a list of platforms we should plan to support.
+
 * Web
 * Android
 * iOS
@@ -8,10 +10,9 @@ cross platform thing
 * Linux
 * Mac
 * Android TV
-* Fire Stick??
-* LG Web OS???
-* Steam???
+* Fire TV (?)
+* LG webOS (?)
+* Steam (?)
 
 # Inputs
-Keyboard, Mobile, Controller
-
+The app should support a variety of inputs, from keyboard and mouse, to gamepad and even TV remote (?)
