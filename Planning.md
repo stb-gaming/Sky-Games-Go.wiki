@@ -1,5 +1,3 @@
-# Planning
-
 This document serves as a section of notes we should use to plan the project.
 
 ---
