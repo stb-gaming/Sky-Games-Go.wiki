@@ -1,1 +1,4 @@
-Welcome to the Sky-Games-X wiki!
+# "Sky Games X"
+> *working title*
+
+An application that makes Denki's Sky Games
