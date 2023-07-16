@@ -8,7 +8,7 @@ the main target audience would be people in the STG Gaming discord (as they will
 
 # Timeline
 > TBA
-1. Planning docuements
+1. Planning documents
 2. start developing
 3. try compiling to platforms (mobile, desktop, web)
 4. run a game
@@ -17,24 +17,33 @@ the main target audience would be people in the STG Gaming discord (as they will
 
 
 # Team
-- Colbalt
+- cobaltgit
 - DirectGaming
-- Fner
-- Tumble
+- fnuerpod
+- tumble1999
 
- > we will develop in a live share and then eventialy dispirce into our own sections of code
+ > we will develop in a live share and then eventually disperse into our own sections of code
 
 
 # Methods of testing
 
-__Tumble__ has a **linux** pc
+Person              |Chrome|Firefox  |Safari  |Windows|Mac|Linux       |Android  |iOS|Android TV|LG WebOS
+--------------------|------|---------|--------|-------|---|------------|---------|---|          |
+Tumble              |Brave |LibreWolf|Epiphany|Wine   |   |Artix       |Pixel3   |   |xiaomi    |
+Cobalt              |Chrome|         |        |10     |   |Ubuntu (WSL)|S21 Ultra|   |fire tv   |
+Evil Hamburger 64   |      |         |Safari  |       |yes|            |         |yes|          |
+ixa                 |      |         |Safari  |       |   |            |         |yes|          |
+pepi                |      |         |Safari  |       |   |            |         |yes|          |
+fnuer               |      |         |        |       |   |            |         |   |          |
+mayormaynotknowdaway|      |         |        |       |   |            |         |   |          |yes
 
-__Tumble__ and __Cobalt__ have **Android** phones
+We will not use analytics or any methods of automated data collection, Discord communication will be used for testing.
 
-__Calbalt__ has a **windows** pc
 
-__Robert__ and __Evil Hamburger64__ have **mac** computers
-
-__ixa__ __pepsi__ and __evil hambuger__ have **iPhones**
-
-we will not use analytics or any methods of automatied data collection, we will use discord communication
+# Releases
+Github Pages: (deploment)
+Windows: .exe (portable), .zip
+Mac: .pkg, .zip
+Linux: .AppImage,.tar.gz
+Android (TV), FireTV: .apk
+iOS: .ipa

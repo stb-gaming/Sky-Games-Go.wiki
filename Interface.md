@@ -27,18 +27,17 @@ __Colours__
 
 > Applies to: *Desktop*, *Mobile*
 
-When installing games, if their are multiple library folders setup it should prompt the user to pick one
+When installing games, if there are multiple library folders setup it should prompt the user to pick one
 
-games should be installed by downloading https://denki.co.uk/sky/(id)/app.(html,js,wasm,id)
+games should be installed by downloading https://denki.co.uk/sky/{id}/app.{html,js,wasm,data}
 
-but some sort of extention of this should be allowed to support things like https://beehive-bedlam.com/
-
+By extension, we could also support https://beehive-bedlam.com
 
 ## Settings
 
 - Theme - change theme between different looks such as Open... Sky Gamestar and Sky Games and maybe any others
 - Game folders *disabled on the web version* - manage multiple game folders where people can download their games to
-- Userscripts *disabled on the webversion and prompt people to get tampermonkey or grease monkey or violent mokey* - enable and disable the userscripts
+- Userscripts *disabled on the web version, prompt people to get Tampermonkey/Greasemonkey/Violentmonkey, maybe even have links to install the userscripts* - enable and disable the userscripts
 
 ## Themes
 
