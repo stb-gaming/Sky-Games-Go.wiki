@@ -28,7 +28,7 @@ the main target audience would be people in the STG Gaming discord (as they will
 # Methods of testing
 
 Person              |Chrome|Firefox  |Safari  |Windows|Mac|Linux       |Android  |iOS|Android TV|LG WebOS
---------------------|------|---------|--------|-------|---|------------|---------|---|          |
+--------------------|------|---------|--------|-------|---|------------|---------|---|----------|--------
 Tumble              |Brave |LibreWolf|Epiphany|Wine   |   |Artix       |Pixel3   |   |xiaomi    |
 Cobalt              |Chrome|         |        |10     |   |Ubuntu (WSL)|S21 Ultra|   |fire tv   |
 Evil Hamburger 64   |      |         |Safari  |       |yes|            |         |yes|          |
