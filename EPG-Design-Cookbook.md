@@ -21,3 +21,5 @@ Note that the menu buttons should not allow text to visibly wrap (as it runs off
 As can be seen in the above image, the first menu item has an inconsistent text casing in comparison to the rest of the menu entries.
 
 **IF YOU PICK FULLY UPPERCASE, FULLY LOWERCASE OR A MIX - STICK TO THAT CASING STYLE IN YOUR MENU**
+
+An example of where you would have fully uppercase menu entries are the TV Guide, Box Office and Services menus. The only menu in the real EPG which allows the use of lowercase letters is the Interactive menu.
