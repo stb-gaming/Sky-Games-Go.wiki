@@ -15,3 +15,9 @@ Note the categories at the top of the screen, these aren't exactly necessary if 
 If your title text for a button is going to extend the bounds, DO NOT USE THAT TITLE TEXT. Come up with another title text that will suit the button, or shorten what you are trying to put into it.
 
 Note that the menu buttons should not allow text to visibly wrap (as it runs off the screen), but on some browsers it could visibly wrap which would hamper user experience.
+### Inconsistent Text Case
+![](https://i.imgur.com/Bh799TU.png)
+
+As can be seen in the above image, the first menu item has an inconsistent text casing in comparison to the rest of the menu entries.
+
+**IF YOU PICK FULLY UPPERCASE, FULLY LOWERCASE OR A MIX - STICK TO THAT CASING STYLE IN YOUR MENU**
