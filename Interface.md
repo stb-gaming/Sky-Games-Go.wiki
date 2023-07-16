@@ -9,9 +9,7 @@ alot of the functionality will be inspired my steam such as the library manageme
 
 __List of games__
 
-clicking on one installs the game
 
-but if you are on the website it should just link you straight to the game
 
 if you are offline the non installed games should be greayed out
 
