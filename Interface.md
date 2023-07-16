@@ -33,6 +33,26 @@ games should be installed by downloading https://denki.co.uk/sky/{id}/app.{html,
 
 By extension, we could also support https://beehive-bedlam.com
 
+
+```
+[
+	{
+		files: [
+			"https://denki.co.uk/sky/${id}/app.html"
+			"https://denki.co.uk/sky/${id}/app.js"
+			"https://denki.co.uk/sky/${id}/app.wasm"
+			"https://denki.co.uk/sky/${id}/app.data"
+		]
+	},
+	{
+		"id":"beehive-bedlam.com",
+		files: [
+			"todo: get list of files for beehive bedlam
+		]
+	}
+]
+```
+
 ## Settings
 
 - Theme - change theme between different looks such as Open... Sky Gamestar and Sky Games and maybe any others
