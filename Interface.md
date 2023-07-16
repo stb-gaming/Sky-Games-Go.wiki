@@ -1,19 +1,21 @@
 # Interface and menus
 alot of the functionality will be inspired my steam such as the library management
 
-* '*Desktop*' - means the windows, mac,linux client
+* '*Desktop*' - client app for Windows, Mac and Linux
 * '*Web*' - means the future https://stb-gaming.github.io/sky-games
-* '*Mobile*' means Android(TV), iOS/iPadOS
+* '*Mobile*' means Android (TV), iOS/iPadOS
 
 ## Games List
 
 __List of games__
 
+Clicking on a game should either:
+* **Desktop** - install the game if not already installed (maybe bring the user to a menu where they can select the folder)
+* **Web** - link directly to the game
 
+Games that are not installed should be greyed out when offline on the desktop version
 
-if you are offline the non installed games should be greayed out
-
-__Coloirs__
+__Colours__
 | Colour | Web          | Desktop   | Mobile    |
 |--------|--------------|-----------|-----------|
 | Red    | Controls     | Downloads | Downloads |
