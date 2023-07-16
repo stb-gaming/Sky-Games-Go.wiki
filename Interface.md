@@ -16,11 +16,12 @@ but if you are on the website it should just link you straight to the game
 if you are offline the non installed games should be greayed out
 
 __Coloirs__
-
-* **Red**: Help (on the web version show the deski controls thing)
-* **Green**: Sort Games
-* **Yellow**: Music (if the theme has any)
-* **Blue**: Settings
+| Colour | Web          | Desktop   | Mobile    |
+|--------|--------------|-----------|-----------|
+| Red    | Controls     | Downloads | Downloads |
+| Green  | Sort         | Sort      | Sort      |
+| Yellow | Music        | Music     | Music     |
+| Blue   | Settings     | Settings  | Settings  |
 
 # Installing games
 
