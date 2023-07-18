@@ -12,7 +12,8 @@ f(x)=mod(x-1998,13)+1998
 1998-2010
 
 music sourcfe http://letscommunicate.co.uk/skyepgmusic/
-and on december pick a or b basedon if the year is even or od
+
+in december pick a or b based on if the year is even or odd
 
 pick random track from pack (but dont change on refresh)
 
