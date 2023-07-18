@@ -33,15 +33,15 @@ Tumble              |Brave |LibreWolf|Epiphany|Wine   |   |Artix       |Pixel3  
 Cobalt              |Chrome|         |        |10     |   |Ubuntu (WSL)|S21 Ultra|   |fire tv   |
 Evil Hamburger 64   |      |         |Safari  |       |yes|            |         |yes|          |
 ixa                 |      |         |Safari  |       |   |            |         |yes|          |
-pepi                |      |         |Safari  |       |   |            |         |yes|          |
+Pepsi               |      |         |Safari  |       |   |            |         |yes|          |
 fnuer               |      |         |        |       |   |            |         |   |          |
-mayormaynotknowdaway|      |         |        |       |   |            |         |   |          |yes
+mayormaynotknowdewae|      |         |        |       |   |            |         |   |          |yes
 
 We will not use analytics or any methods of automated data collection, Discord communication will be used for testing.
 
 
 # Releases
-Github Pages: (deploment)
+Github Pages: (deployment)
 Windows: .exe (portable), .zip
 Mac: .pkg, .zip
 Linux: .AppImage,.tar.gz
