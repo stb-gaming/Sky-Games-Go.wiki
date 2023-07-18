@@ -1,9 +1,10 @@
-ok so epg opened in 1998
+ok so epg opened in 1998 - 2010
 
-lets say Original: 1998 - 2004
-2005: 2005-2007
-2008: 2008
-2009: 2009 - 2010
+lets say
+* Original: 1998 - 2004
+* 2005: 2005-2007
+* 2008: 2008
+* 2009: 2009 - 2010
 
 
 so given
