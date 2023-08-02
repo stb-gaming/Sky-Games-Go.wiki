@@ -41,9 +41,9 @@ We will not use analytics or any methods of automated data collection, Discord c
 
 
 # Releases
-Github Pages: (deployment)
-Windows: .exe (portable), .zip
-Mac: .pkg, .zip
-Linux: .AppImage,.tar.gz
-Android (TV), FireTV: .apk
-iOS: .ipa
+* Web: Cloudflare Pages deployment
+* Windows: .exe (portable), .zip
+* Mac: .pkg/.zip
+* Linux: .AppImage,.tar.gz
+* Android-based systems: .apk
+* iOS: .ipa
