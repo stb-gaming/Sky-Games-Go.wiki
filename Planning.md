@@ -20,7 +20,7 @@ Below is a list of platforms we should plan to support.
 The app should support a variety of inputs, from keyboard and mouse, to gamepad and even TV remote (?)
 
 ## Menus API
-The `createMenu` function is borrowed from [sky-games](https://github.com/stb-gaming/sky-games) for the EPG and Sky Games menu navigation
+The `createMenu` function is borrowed from [stb-gaming.github.io](https://stb-gaming.github.io/assets/js/menu.js) for the EPG and Sky Games menu navigation
 
 ## Features
 * Settings menu
