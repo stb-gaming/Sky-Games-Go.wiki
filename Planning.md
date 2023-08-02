@@ -20,12 +20,13 @@ Below is a list of platforms we should plan to support.
 The app should support a variety of inputs, from keyboard and mouse, to gamepad and even TV remote (?)
 
 ## Menus API
-The menu api i made could be useful or we might rewrte it
+The `createMenu` function is borrowed from [sky-games](https://github.com/stb-gaming/sky-games) for the EPG and Sky Games menu navigation
 
 ## Features
-* Settings
-* Themes (diferent menu layouts such as open... Sky Gamestar Sky Games)
-* Userscripts (Sky remote api, Controller, Mobile, Beehive bedlam)
+* Settings menu
+* Themes (based on different menu layouts such as those used in Open..../Sky Gamestar)
+* Userscripts:
+    * Download links to userscripts on the web version (accessed through Settings)
 
 ## Future of the userscripts
-Hopefully they should still stick around for people who don't have this program
+[Userscripts repo](https://github.com/stb-gaming/userscripts) will be archived and development of userscripts will be transferred to this project
