@@ -15,7 +15,7 @@
 * i - g
 * Vol+ - n/a
 * Vol-  - n/a
-* Direction Buttons - Arrow Keys /  I J K L
+* Direction Buttons - Arrow Keys / I J K L
 * Select - Space / Enter
 * Ch+ - Page Up
 * Ch- - Page Down
